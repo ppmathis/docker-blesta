@@ -14,9 +14,9 @@ variable "PLATFORMS" {
 variable "VERSIONS" {
   default = [
     {
-      blesta-version = "5.13.12"
-      blesta-sha256 = "bdd2da3c133df027a6506963a5ab97a7dff1871fb1330802f9dbcce2d43999bc"
-      blesta-download-id = "331"
+      blesta-version = "5.13.13"
+      blesta-sha256 = "d648ad34be2361d21208ea32ef1acdd34c029bd8edea13dc33c520b5d9a2a321"
+      blesta-download-id = "334"
       alpine-version = "3.24"
       php-version = "8.3"
       php-min-version = "8.3.36"
@@ -31,9 +31,9 @@ variable "VERSIONS" {
       extra-tags = []
     },
     {
-      blesta-version = "6.0.5"
-      blesta-sha256 = "8a53c506f1bf1b7be401554c4d94f24046d1cbfa9b1cb1b8b5e711238ff66134"
-      blesta-download-id = "330"
+      blesta-version = "6.0.6"
+      blesta-sha256 = "7695274bc7e1f8b3aecc5c3c1419c4d420365c8e0d4883f5b40721821f28996f"
+      blesta-download-id = "335"
       alpine-version = "3.24"
       php-version = "8.3"
       php-min-version = "8.3.36"
